@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{FDDD42BF-8898-41BD-8B1F-A4F4BD006745}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>HLTStudio</RootNamespace>
+    <AssemblyName>HLTGame</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DxLibDotNet">
+      <HintPath>C:\home\DxLibDotNet\DxLibDotNet3_24f\DxLibDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common.cs" />
+    <Compile Include="Commons\ArgsReader.cs" />
+    <Compile Include="Commons\ProcMain.cs" />
+    <Compile Include="Commons\Randomizer.cs" />
+    <Compile Include="Commons\SCommon.cs" />
+    <Compile Include="Commons\SimpleDateTime.cs" />
+    <Compile Include="Commons\WorkingDir.cs" />
+    <Compile Include="Consts.cs" />
+    <Compile Include="GameCustoms\Fonts.cs" />
+    <Compile Include="GameCommons\ACrash.cs" />
+    <Compile Include="GameCommons\AInput.cs" />
+    <Compile Include="GameCommons\AKeyboard.cs" />
+    <Compile Include="GameCommons\AMouse.cs" />
+    <Compile Include="GameCommons\AMusic.cs" />
+    <Compile Include="GameCommons\APad.cs" />
+    <Compile Include="GameCommons\APicture.cs" />
+    <Compile Include="GameCommons\AScene.cs" />
+    <Compile Include="GameCommons\ASoundEffect.cs" />
+    <Compile Include="GameCommons\DD.cs" />
+    <Compile Include="GameCommons\GameProcMain.cs" />
+    <Compile Include="GameCommons\LibbonDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameCommons\LibbonDialog.Designer.cs">
+      <DependentUpon>LibbonDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameCommons\ResourceCluster.cs" />
+    <Compile Include="GameCommons\VScreen.cs" />
+    <Compile Include="GameCommons\Win32APIWrapper.cs" />
+    <Compile Include="GameCustoms\GameConfig.cs" />
+    <Compile Include="Drawings\D2Point.cs" />
+    <Compile Include="Drawings\D2Size.cs" />
+    <Compile Include="Drawings\D3Color.cs" />
+    <Compile Include="Drawings\D4Color.cs" />
+    <Compile Include="Drawings\D4Rect.cs" />
+    <Compile Include="Drawings\I2Point.cs" />
+    <Compile Include="Drawings\I2Size.cs" />
+    <Compile Include="Drawings\I3Color.cs" />
+    <Compile Include="Drawings\I4Color.cs" />
+    <Compile Include="Drawings\I4Rect.cs" />
+    <Compile Include="Drawings\P4Poly.cs" />
+    <Compile Include="Extensions.cs" />
+    <Compile Include="GameCustoms\GameSetting.cs" />
+    <Compile Include="Games\Adventures\Adventure_House.cs" />
+    <Compile Include="Games\Adventures\Adventure_MagicShop.cs" />
+    <Compile Include="Games\Adventures\AdventureEngine.cs" />
+    <Compile Include="Games\Adventures\AdventureScenario.cs" />
+    <Compile Include="Games\FrontEnds\ContinueMenu.cs" />
+    <Compile Include="Games\FrontEnds\GameStatus.cs" />
+    <Compile Include="Games\FrontEnds\Logo.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Inventories\InventoryBase.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Inventories\Inventory_DoubleJump.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Inventories\Inventory_Laser.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Inventories\Inventory_Rapid.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Items\ItemBase.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Items\Item_Dummy0001.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Items\Item_MagicGem.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_Dog.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_Frog.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_サイドホッパー.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_リオ.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_スクリー.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_ジーマ.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Ordinaries\Enemy_ノコノコ.cs" />
+    <Compile Include="Games\Gameplays\Enemies\EnemyBase.cs" />
+    <Compile Include="Games\Gameplays\Enemies\EnemyCatalog.cs" />
+    <Compile Include="Games\Gameplays\Enemies\EnemyCommon.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Enemy_Entrance.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Enemy_None.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Structures\Structure_House.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Structures\Structure_MagicShop.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Structures\Structure_SavePoint.cs" />
+    <Compile Include="Games\Gameplays\Enemies\Enemy_Test0001.cs" />
+    <Compile Include="Games\Gameplays\APCommon.cs" />
+    <Compile Include="Games\Gameplays\APConsts.cs" />
+    <Compile Include="Games\Gameplays\Effects.cs" />
+    <Compile Include="Games\Gameplays\APField.cs" />
+    <Compile Include="Games\Gameplays\APGame.cs" />
+    <Compile Include="Games\Gameplays\PlayerStatusDisplay.cs" />
+    <Compile Include="Games\Gameplays\PauseSupplyMenu.cs" />
+    <Compile Include="Games\Gameplays\PauseWeaponMenu.cs" />
+    <Compile Include="Games\Gameplays\Supplies\SupplyBase.cs" />
+    <Compile Include="Games\Gameplays\Supplies\SupplyCatalog.cs" />
+    <Compile Include="Games\Gameplays\Supplies\OwnedSupply.cs" />
+    <Compile Include="Games\Gameplays\Supplies\Supply_HealingPotion.cs" />
+    <Compile Include="Games\Gameplays\GameMaster.cs" />
+    <Compile Include="Games\Gameplays\MusicCatalog.cs" />
+    <Compile Include="Games\Gameplays\Milfistella.cs" />
+    <Compile Include="Games\Gameplays\APWorld.cs" />
+    <Compile Include="Games\Gameplays\Weapons\WeaponBase.cs" />
+    <Compile Include="Games\Gameplays\Weapons\WeaponCatalog.cs" />
+    <Compile Include="Games\Gameplays\Weapons\WeaponCommon.cs" />
+    <Compile Include="Games\Gameplays\Weapons\Weapon_FireBall.cs" />
+    <Compile Include="Games\Gameplays\Weapons\Weapon_Laser.cs" />
+    <Compile Include="Games\Gameplays\Weapons\Weapon_Normal.cs" />
+    <Compile Include="Games\Gameplays\Weapons\Weapon_Rapid.cs" />
+    <Compile Include="Games\Gameplays\Weapons\Weapon_OneTime.cs" />
+    <Compile Include="Games\Gameplays\Weapons\Weapon_WaveBeam.cs" />
+    <Compile Include="Games\Gameplays\Tiles\TileBase.cs" />
+    <Compile Include="Games\Gameplays\Tiles\TileCatalog.cs" />
+    <Compile Include="Games\Gameplays\Tiles\TileCommon.cs" />
+    <Compile Include="Games\Gameplays\Tiles\Tile_None.cs" />
+    <Compile Include="Games\Gameplays\Tiles\Tile_地中.cs" />
+    <Compile Include="Games\Gameplays\Tiles\Tile_石壁.cs" />
+    <Compile Include="Games\Gameplays\Walls\WallBase.cs" />
+    <Compile Include="Games\Gameplays\Walls\WallCatalog.cs" />
+    <Compile Include="Games\Gameplays\Walls\WallCommon.cs" />
+    <Compile Include="Games\Gameplays\Walls\Wall_OnePictureBase.cs" />
+    <Compile Include="Games\Gameplays\Walls\Wall_OnePicture_0001.cs" />
+    <Compile Include="Games\Gameplays\Walls\Wall_OnePicture_0002.cs" />
+    <Compile Include="Games\Gameplays\Walls\Wall_OnePicture_0003.cs" />
+    <Compile Include="Games\FrontEnds\SaveMenu.cs" />
+    <Compile Include="Games\FrontEnds\SimpleMenu.cs" />
+    <Compile Include="Games\FrontEnds\TitleMenu.cs" />
+    <Compile Include="GUIProcMain.cs" />
+    <Compile Include="GameCustoms\Inputs.cs" />
+    <Compile Include="MainWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainWin.Designer.cs">
+      <DependentUpon>MainWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameCustoms\Musics.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="GameCustoms\Pictures.cs" />
+    <Compile Include="GameCustoms\SoundEffects.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tools\CsvFileReader.cs" />
+    <Compile Include="Tools\IntArrayTools.cs" />
+    <Compile Include="Tools\XRandom.cs" />
+    <Compile Include="UProgram.cs" />
+    <EmbeddedResource Include="GameCommons\LibbonDialog.resx">
+      <DependentUpon>LibbonDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainWin.resx">
+      <DependentUpon>MainWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="app.ico" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>COPY C:\home\DxLibDotNet\DxLibDotNet3_24f\DxLib.dll $(TargetDir).</PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
